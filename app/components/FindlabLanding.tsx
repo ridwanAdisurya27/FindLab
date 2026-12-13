@@ -8,6 +8,7 @@ import {
   type LabListing,
   type ListingKind,
 } from "../data/findlab";
+import Image from "next/image";
 
 type ModalState =
   | { type: "closed" }
@@ -264,12 +265,7 @@ export default function FindlabLanding() {
       <div className="bg-[#eaf3f8] rounded-b-[24px] w-full overflow-x-clip">
         <header className="max-w-[1280px] mx-auto px-5 sm:px-8 py-5 flex items-center justify-between gap-4">
           <a href="#" className="flex items-center gap-[10px] shrink-0">
-            <span className="bg-[#1769aa] flex items-center justify-center rounded-[12px] size-9 shrink-0">
-              <img src="/figma/2928d7583fcdd219.svg" alt="" width={17} height={17} />
-            </span>
-            <span className="font-semibold text-[20px] leading-[28px] tracking-[-0.5px] text-[#123b5d]">
-              Findlab
-            </span>
+            <Image src="/logo.png" alt="Findlab" width={150} height={150} />
           </a>
 
           <nav aria-label="Primary" className="hidden md:flex items-center gap-8">
@@ -296,7 +292,6 @@ export default function FindlabLanding() {
           <div className="hidden md:flex items-center gap-3 shrink-0">
             <button
               type="button"
-              onClick={() => openBooking(undefined, "lab")}
               className="bg-[#1769aa] px-5 py-[10px] font-semibold text-[14px] leading-[20px] text-white hover:bg-[#12558a] transition-colors"
             >
               Download Now!
@@ -376,7 +371,6 @@ export default function FindlabLanding() {
             <div className="flex flex-wrap items-center gap-4 pt-2">
               <button
                 type="button"
-                onClick={() => openBooking(LAB_LISTINGS[0], "lab")}
                 className="bg-[#1769aa] hover:bg-[#12558a] transition-colors flex items-center gap-2 px-7 py-[14px] font-semibold text-[14px] leading-[20px] text-white"
               >
                 <img src="/figma/4f506ee4134dc06b.svg" alt="" width={17} height={17} />
@@ -432,7 +426,7 @@ export default function FindlabLanding() {
                   Active Directory
                 </p>
                 <p className="font-semibold text-[14px] leading-[22px] text-[#123b5d]">
-                  [REAL DATA]
+                  80+
                 </p>
               </div>
 
@@ -445,11 +439,10 @@ export default function FindlabLanding() {
                     Canopy PCR Suite
                   </p>
                   <p className="font-medium text-[12px] leading-[16px] text-[#3d5266] mt-1">
-                    Schedule: [REAL DATA]
+                    Schedule: Today
                   </p>
                   <button
                     type="button"
-                    onClick={() => openBooking(LAB_LISTINGS[0], "lab")}
                     className="mt-2 bg-[#1769aa] hover:bg-[#12558a] transition-colors px-3 py-1.5 font-semibold text-[12px] leading-[16px] tracking-[0.2px] text-white"
                   >
                     Book Slot
@@ -693,7 +686,6 @@ export default function FindlabLanding() {
                       </span>
                       <button
                         type="button"
-                        onClick={() => openBooking(item, "lab")}
                         className="bg-[#1769aa] hover:bg-[#12558a] text-white px-3.5 py-2 text-[12px] font-semibold transition-colors"
                       >
                         Request Slot
@@ -757,16 +749,11 @@ export default function FindlabLanding() {
           </form>
         </section>
 
-        <footer className="relative z-[1] w-full bg-[#123b5d] rounded-t-[24px] pt-32 pb-10 text-white">
+        <footer className="relative z-[1] w-full bg-[#123b5d] rounded-t-[24px] pt-32 pb-10 text-background">
           <div className="max-w-[1280px] mx-auto px-5 sm:px-8 pb-12 border-b border-[#64748b4d] grid grid-cols-1 md:grid-cols-12 gap-10">
             <div className="md:col-span-4 flex flex-col gap-4 items-start">
               <div className="flex items-center gap-[10px]">
-                <span className="bg-[#20b8b0] rounded-[12px] size-9 flex items-center justify-center">
-                  <img src="/figma/fe670c9d7826f5c3.svg" alt="" width={17} height={17} />
-                </span>
-                <span className="font-semibold text-[20px] leading-[28px] text-white">
-                  Findlab
-                </span>
+                <Image src="/logo.png" alt="Findlab" width={200} height={200} />
               </div>
               <p className="font-normal text-[14px] leading-[22px] text-[#eaf3f8cc] max-w-[320px]">
                 Connecting accredited laboratory infrastructure with field research expeditions
